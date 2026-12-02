@@ -1,0 +1,24 @@
+{
+ "last_ok": 1796203198.0606232,
+ "epoch": 3,
+ "restarts": 3,
+ "llm_timeouts": 0,
+ "llm_errors": 0,
+ "events": [
+  {
+   "t_min": 10.4,
+   "reason": "unhealthy before rep 0: <HTTPError 404: 'Not Found'>",
+   "epoch": 1
+  },
+  {
+   "t_min": 63.8,
+   "reason": "clean restart before rep 1",
+   "epoch": 2
+  },
+  {
+   "t_min": 66.8,
+   "reason": "unhealthy before rep 1: <HTTPError 404: 'Not Found'>",
+   "epoch": 3
+  }
+ ]
+}

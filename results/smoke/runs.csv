@@ -1,0 +1,6 @@
+arm,rep,task,repo,resolved,tool_calls,seconds,agent_seconds,patch_chars,patch_files,test_exit,error,llm_calls,infra
+Base_min_greedy,0,fastapi_14492,fastapi/fastapi,True,3,23.0,22.9,391,1,0,,5,
+Base_min_greedy,0,rich_3006,Textualize/rich,True,4,38.5,38.5,558,1,0,,6,
+Base_min_greedy,0,fastapi_14791,fastapi/fastapi,False,4,44.6,44.5,501,1,1,,7,
+Base_min_greedy,0,httpx_3672,encode/httpx,False,13,132.5,132.5,595,1,1,,15,
+Base_min_greedy,0,requests_6629,psf/requests,False,4,137.0,137.0,516,1,1,,6,

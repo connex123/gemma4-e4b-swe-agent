@@ -1,0 +1,14 @@
+{
+ "last_ok": 1796213257.6885662,
+ "epoch": 1,
+ "restarts": 1,
+ "llm_timeouts": 1,
+ "llm_errors": 0,
+ "events": [
+  {
+   "t_min": 80.2,
+   "reason": "clean restart before rep 1",
+   "epoch": 1
+  }
+ ]
+}

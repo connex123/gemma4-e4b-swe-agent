@@ -1,0 +1,1 @@
+{"capture": false, "probe": false, "jobs": [{"arms": ["Base_min_gate_greedy"], "split": ["dev_eval", "train"], "reps": 2, "rep_offset": 0, "deadline_min": 75}]}

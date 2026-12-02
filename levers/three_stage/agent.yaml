@@ -1,0 +1,7 @@
+agent_class: SequentialAgent
+name: swe_pipeline
+description: Read-only localizer writes a compact brief, a coder with a clean context implements it, then a gated reviewer submits clean patches immediately and repairs only broken ones.
+sub_agents:
+  - config_path: sub_agents/localizer.yaml
+  - config_path: sub_agents/coder.yaml
+  - config_path: sub_agents/rescue.yaml

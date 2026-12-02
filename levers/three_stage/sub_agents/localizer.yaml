@@ -1,0 +1,9 @@
+name: localizer
+model: gemma-4-e4b-it-qat-w4a16-ct
+instruction: !include ../prompts/localizer.md
+output_key: localizer_brief
+tools:
+  - read_file
+skills:
+  - skills/swe-kit
+generate_content_config: !include ../configs/sampling.yaml

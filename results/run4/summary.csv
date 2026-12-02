@@ -1,0 +1,4 @@
+arm,n,solved,empty_patch,med_calls,mean_s,p90_s
+Base_min_greedy,96,11,10,10.0,194.615625,402.29999999999995
+R_rescue_greedy,96,9,7,14.5,230.7125,481.45000000000005
+R_rescue_v1,96,9,8,15.0,245.6760416666667,454.95

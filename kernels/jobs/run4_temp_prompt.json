@@ -1,0 +1,1 @@
+{"capture": false, "probe": false, "jobs": [{"arms": ["R_rescue_v1", "R_rescue_greedy", "Base_min_greedy"], "split": "dev_eval", "reps": 2, "rep_offset": 0, "deadline_min": 88}]}

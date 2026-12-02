@@ -1,0 +1,13 @@
+name: reviewer
+model: gemma-4-e4b-it-qat-w4a16-ct
+include_contents: none
+instruction: !include ../prompts/rescue.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - get_status
+  - submit_patch
+generate_content_config: !include ../configs/sampling.yaml
+skills:
+  - skills/review-gate

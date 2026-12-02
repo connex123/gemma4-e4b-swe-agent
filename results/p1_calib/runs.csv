@@ -1,0 +1,145 @@
+arm,rep,task,repo,resolved,tool_calls,seconds,agent_seconds,patch_chars,patch_files,test_exit,error,llm_calls
+B_t768,0,fastapi_11355,fastapi/fastapi,False,11,119.8,119.7,654,1,1,,13
+B_t768,0,fastapi_12942,fastapi/fastapi,False,16,175.4,175.3,999,1,1,,18
+A_t0,0,fastapi_12942,fastapi/fastapi,False,13,196.0,195.9,1169,1,1,,15
+A_t0,0,fastapi_11355,fastapi/fastapi,False,12,221.6,221.5,3016,1,1,,16
+A_t0,0,fastapi_14306,fastapi/fastapi,False,16,224.9,224.8,2137,1,1,,19
+A_t0,0,fastapi_14258,fastapi/fastapi,False,28,398.1,398.0,879,1,2,,31
+B_t768,0,fastapi_13786,fastapi/fastapi,False,18,399.7,399.6,3048,2,1,,27
+A_t0,0,fastapi_13786,fastapi/fastapi,False,22,406.4,406.3,3805,1,2,,24
+B_t768,0,fastapi_14356,fastapi/fastapi,False,16,209.0,208.9,1156,1,1,,18
+B_t768,0,fastapi_14258,fastapi/fastapi,False,23,463.7,463.6,569,1,2,Agent exceeded session timeout (7.5 min),23
+B_t768,0,fastapi_14361,fastapi/fastapi,False,9,109.2,109.1,384,1,1,,11
+B_t768,0,fastapi_14306,fastapi/fastapi,False,28,339.0,338.9,4375,2,1,,31
+A_t0,0,fastapi_14361,fastapi/fastapi,False,14,178.0,177.9,592,1,1,,18
+A_t0,0,fastapi_14455,fastapi/fastapi,False,6,62.6,62.5,493,1,1,,9
+A_t0,0,fastapi_14430,fastapi/fastapi,False,8,144.6,144.5,581,1,1,,10
+A_t0,0,fastapi_14372,fastapi/fastapi,False,22,239.5,239.4,1605,1,2,,28
+A_t0,0,fastapi_14356,fastapi/fastapi,False,24,460.4,460.3,4221,1,2,Agent exceeded session timeout (7.5 min),27
+B_t768,0,fastapi_14372,fastapi/fastapi,False,26,255.4,255.3,1870,1,2,,28
+A_t0,0,fastapi_14458,fastapi/fastapi,False,11,176.7,176.6,1193,1,1,,13
+A_t0,0,fastapi_14492,fastapi/fastapi,True,5,60.0,59.9,391,1,0,,8
+B_t768,0,fastapi_14430,fastapi/fastapi,False,14,303.5,303.4,36820,1,2,,18
+B_t768,0,fastapi_14482,fastapi/fastapi,False,9,126.8,126.7,531,1,1,,11
+B_t768,0,fastapi_14458,fastapi/fastapi,False,15,229.3,229.2,4103,1,2,,17
+A_t0,0,fastapi_14583,fastapi/fastapi,False,6,63.8,63.7,665,1,1,,8
+B_t768,0,fastapi_14583,fastapi/fastapi,False,6,55.6,55.5,648,1,1,,8
+A_t0,0,fastapi_14459,fastapi/fastapi,False,28,282.6,282.5,1607,1,1,Agent exceeded tool call budget (28 calls),39
+B_t768,0,fastapi_14492,fastapi/fastapi,False,18,122.3,122.2,3256,10,1,,20
+B_t768,0,fastapi_14455,fastapi/fastapi,False,28,371.1,371.0,446,1,1,,32
+A_t0,0,fastapi_14482,fastapi/fastapi,False,28,230.0,229.9,498,1,1,,34
+A_t0,0,fastapi_14791,fastapi/fastapi,False,4,50.2,50.1,578,1,1,,7
+B_t768,0,fastapi_14953,fastapi/fastapi,False,5,30.0,29.9,560,1,1,,7
+A_t0,0,fastapi_14953,fastapi/fastapi,False,8,53.4,53.2,560,1,1,,10
+B_t768,0,fastapi_14459,fastapi/fastapi,False,27,299.0,298.9,1433,1,2,,30
+B_t768,0,fastapi_14791,fastapi/fastapi,False,6,90.1,90.0,837,1,1,,8
+B_t768,0,fastapi_14962,fastapi/fastapi,False,10,79.7,79.6,1108,1,1,,12
+A_t0,0,fastapi_14609,fastapi/fastapi,False,11,180.4,180.3,2925,1,2,,13
+A_t0,0,fastapi_15023,fastapi/fastapi,False,7,74.3,74.1,707,1,1,,9
+B_t768,0,fastapi_15023,fastapi/fastapi,False,9,106.5,106.3,694,1,1,,11
+B_t768,0,fastapi_15763,fastapi/fastapi,False,12,110.3,110.1,575,1,1,,14
+B_t768,0,fastapi_14609,fastapi/fastapi,False,28,276.7,276.5,6425,4,2,,30
+A_t0,0,fastapi_14962,fastapi/fastapi,False,14,226.7,225.1,633,1,1,,16
+B_t768,0,fastapi_14986,fastapi/fastapi,False,11,194.4,194.3,0,0,1,,13
+A_t0,0,fastapi_15763,fastapi/fastapi,False,18,157.4,157.3,717,1,1,,20
+A_t0,0,fastapi_15785,fastapi/fastapi,False,9,122.9,122.8,954,1,2,,11
+A_t0,0,fastapi_14986,fastapi/fastapi,False,18,220.2,220.0,265,1,1,,20
+B_t768,0,fastapi_9555,fastapi/fastapi,False,7,165.8,165.6,536,1,1,,11
+B_t768,0,fastapi_15785,fastapi/fastapi,False,15,242.2,242.1,1001,1,2,,17
+A_t0,0,fastapi_9555,fastapi/fastapi,False,9,187.1,187.0,960,1,1,,11
+A_t0,0,requests_6592,psf/requests,True,6,456.6,456.5,579,1,0,,8
+B_t768,0,requests_6592,psf/requests,True,6,452.8,452.8,579,1,0,,8
+B_t768,0,fastapi_15800,fastapi/fastapi,False,12,480.8,480.8,0,0,-1,Agent exceeded session timeout (7.5 min),13
+A_t0,0,fastapi_15800,fastapi/fastapi,False,15,503.3,503.2,2600,3,2,Agent exceeded session timeout (7.5 min),19
+A_t0,0,requests_6629,psf/requests,False,9,581.5,581.4,565,1,1,Agent exceeded session timeout (7.5 min),9
+B_t768,0,requests_6757,psf/requests,False,6,429.1,429.1,315,1,2,,8
+A_t0,0,requests_6757,psf/requests,False,11,453.8,453.7,247,1,2,Agent exceeded session timeout (7.5 min),11
+A_t0,0,rich_3006,Textualize/rich,True,5,41.7,41.7,558,1,0,,7
+B_t768,0,rich_3006,Textualize/rich,True,7,36.8,36.7,558,1,0,,9
+B_t768,0,requests_6629,psf/requests,False,6,521.9,521.8,523,1,1,,8
+A_t0,0,requests_7315,psf/requests,False,14,241.2,241.2,0,0,1,,16
+A_t0,0,requests_7328,psf/requests,False,27,252.1,252.0,632,1,4,,36
+B_t768,0,requests_7328,psf/requests,False,16,289.6,289.5,1658,1,4,,18
+A_t0,0,rich_3063,Textualize/rich,False,6,85.9,85.8,457,1,1,,9
+B_t768,0,rich_3052,Textualize/rich,False,12,159.3,159.2,2319,1,1,,15
+A_t0,0,rich_3052,Textualize/rich,False,14,191.5,191.5,1405,1,1,,16
+A_t0,0,rich_3067,Textualize/rich,True,7,61.7,61.6,657,1,0,,11
+A_t0,0,rich_3061,Textualize/rich,False,15,182.8,182.8,754,1,1,,17
+B_t768,0,requests_7315,psf/requests,True,28,423.4,423.4,650,1,0,,32
+B_t768,0,rich_3105,Textualize/rich,False,11,76.4,76.4,371,1,1,,13
+A_t0,0,rich_3130,Textualize/rich,False,10,97.5,97.5,494,1,1,,13
+B_t768,0,rich_3061,Textualize/rich,False,16,227.8,227.7,396,1,1,,20
+B_t768,0,rich_3063,Textualize/rich,False,12,209.5,209.5,466,1,1,,14
+A_t0,0,rich_3180,Textualize/rich,False,4,57.7,57.7,534,1,1,,6
+A_t0,0,rich_3105,Textualize/rich,False,28,168.1,168.1,865,1,1,,31
+A_t0,0,rich_3278,Textualize/rich,False,5,83.8,83.8,525,1,1,,8
+B_t768,0,rich_3067,Textualize/rich,False,21,255.7,255.6,969,1,1,,23
+B_t768,0,rich_3130,Textualize/rich,False,19,248.8,248.8,1146,1,1,,22
+A_t0,0,rich_3454,Textualize/rich,True,12,162.6,162.6,657,1,0,,17
+B_t768,0,rich_3278,Textualize/rich,False,11,225.9,224.4,534,1,1,,20
+A_t0,0,rich_3472,Textualize/rich,False,12,101.7,101.7,502,1,1,,14
+B_t768,0,rich_3180,Textualize/rich,False,17,260.4,260.4,626,1,1,,21
+B_t768,0,rich_3472,Textualize/rich,False,11,135.5,135.5,580,1,1,,13
+A_t0,0,rich_3468,Textualize/rich,False,25,269.2,269.1,5796,1,1,,27
+B_t768,0,rich_3468,Textualize/rich,False,26,235.6,235.6,2067,1,1,,28
+A_t0,0,rich_3675,Textualize/rich,False,15,147.4,147.4,793,1,1,,18
+B_t768,0,rich_3777,Textualize/rich,False,10,95.3,95.3,612,1,1,,12
+B_t768,0,rich_3675,Textualize/rich,False,13,172.3,172.3,755,1,1,,15
+A_t0,0,rich_3777,Textualize/rich,False,14,149.5,149.5,1217,2,1,,18
+A_t0,0,rich_4075,Textualize/rich,False,9,70.5,70.5,0,0,1,,11
+B_t768,0,rich_3454,Textualize/rich,False,28,452.9,452.9,892,1,1,Agent exceeded session timeout (7.5 min),36
+A_t0,0,rich_3944,Textualize/rich,False,17,162.6,162.5,0,0,1,,20
+B_t768,0,rich_4075,Textualize/rich,False,8,102.9,102.9,613,1,1,,10
+A_t0,0,rich_4079,Textualize/rich,False,6,82.7,82.6,1258,1,1,,10
+B_t768,0,rich_3944,Textualize/rich,False,18,172.6,172.6,849,1,1,,20
+B_t768,0,rich_3480,Textualize/rich,False,10,403.1,403.0,517,1,124,,12
+A_t0,0,rich_3480,Textualize/rich,False,16,481.9,481.8,501,1,124,,18
+B_t768,0,rich_4079,Textualize/rich,False,28,271.3,271.3,334,1,2,,31
+C_skills_t0,0,fastapi_14372,fastapi/fastapi,False,6,68.5,68.4,693,1,1,,11
+C_skills_t0,0,fastapi_11355,fastapi/fastapi,False,9,120.8,120.7,759,1,1,,11
+C_skills_t0,0,fastapi_14306,fastapi/fastapi,False,12,123.2,123.1,2580,1,1,,16
+C_skills_t0,0,fastapi_14430,fastapi/fastapi,False,5,88.3,88.2,765,1,1,,10
+C_skills_t0,0,fastapi_14361,fastapi/fastapi,False,14,157.0,156.9,384,1,1,,18
+C_skills_t0,0,fastapi_14458,fastapi/fastapi,True,7,74.2,74.1,1275,1,0,,9
+C_skills_t0,0,fastapi_14459,fastapi/fastapi,False,8,106.8,106.7,805,1,1,,11
+C_skills_t0,0,fastapi_14492,fastapi/fastapi,False,6,69.3,69.2,209,1,1,,9
+C_skills_t0,0,fastapi_14356,fastapi/fastapi,False,22,276.9,276.8,526,1,1,,29
+C_skills_t0,0,fastapi_14583,fastapi/fastapi,False,4,35.9,35.8,415,1,1,,6
+C_skills_t0,0,fastapi_14455,fastapi/fastapi,False,14,183.9,183.8,835,1,1,,16
+C_skills_t0,0,fastapi_12942,fastapi/fastapi,False,28,311.6,311.5,712,1,1,,33
+C_skills_t0,0,fastapi_13786,fastapi/fastapi,False,16,333.9,333.8,1804,1,2,,19
+C_skills_t0,0,fastapi_14953,fastapi/fastapi,False,6,41.8,41.7,560,1,1,,8
+C_skills_t0,0,fastapi_14791,fastapi/fastapi,False,5,71.1,71.0,498,1,1,,8
+C_skills_t0,0,fastapi_14258,fastapi/fastapi,False,28,384.8,384.6,749,1,2,,32
+C_skills_t0,0,fastapi_15023,fastapi/fastapi,False,7,66.8,66.7,756,1,1,,10
+C_skills_t0,0,fastapi_15763,fastapi/fastapi,False,7,65.9,65.8,604,1,1,,9
+C_skills_t0,0,fastapi_14609,fastapi/fastapi,False,13,294.9,294.8,2883,3,2,,19
+C_skills_t0,0,fastapi_14962,fastapi/fastapi,False,11,258.5,258.4,0,0,1,,15
+C_skills_t0,0,fastapi_14482,fastapi/fastapi,False,17,414.7,414.6,0,0,1,,26
+C_skills_t0,0,requests_6592,psf/requests,True,6,304.4,304.3,579,1,0,,9
+C_skills_t0,0,requests_6757,psf/requests,False,4,161.0,161.0,320,1,2,,7
+C_skills_t0,0,rich_3006,Textualize/rich,True,6,33.0,33.0,558,1,0,,9
+C_skills_t0,0,requests_6629,psf/requests,False,4,306.1,306.0,614,1,1,,8
+C_skills_t0,0,fastapi_9555,fastapi/fastapi,False,5,467.2,467.2,0,0,-1,Agent exceeded session timeout (7.5 min),7
+C_skills_t0,0,fastapi_14986,fastapi/fastapi,False,25,563.4,563.2,819,1,1,Agent exceeded session timeout (7.5 min),25
+C_skills_t0,0,fastapi_15800,fastapi/fastapi,False,17,490.3,490.1,1838,2,2,Agent exceeded session timeout (7.5 min),22
+C_skills_t0,0,fastapi_15785,fastapi/fastapi,False,20,527.1,526.8,1168,1,2,Agent exceeded session timeout (7.5 min),20
+C_skills_t0,0,requests_7315,psf/requests,True,12,375.3,375.3,563,1,0,,18
+C_skills_t0,0,rich_3063,Textualize/rich,False,12,79.3,79.2,406,1,1,,15
+C_skills_t0,0,requests_7328,psf/requests,False,6,287.1,287.0,498,1,1,,10
+C_skills_t0,0,rich_3052,Textualize/rich,False,7,452.5,452.5,1853,1,1,Agent exceeded session timeout (7.5 min),7
+C_skills_t0,0,rich_3061,Textualize/rich,False,11,453.2,453.1,1052,1,1,Agent exceeded session timeout (7.5 min),11
+C_skills_t0,0,rich_3130,Textualize/rich,False,6,452.4,452.4,0,0,-1,Agent exceeded session timeout (7.5 min),7
+C_skills_t0,0,rich_3067,Textualize/rich,False,11,452.7,452.6,486,1,1,Agent exceeded session timeout (7.5 min),11
+C_skills_t0,0,rich_3105,Textualize/rich,False,7,452.8,452.8,427,1,1,Agent exceeded session timeout (7.5 min),8
+C_skills_t0,0,rich_3180,Textualize/rich,False,2,450.8,450.8,0,0,-1,Agent exceeded session timeout (7.5 min),2
+C_skills_t0,0,rich_3278,Textualize/rich,False,0,450.8,450.8,0,0,-1,Agent exceeded session timeout (7.5 min),0
+C_skills_t0,0,rich_3454,Textualize/rich,False,0,450.8,450.8,0,0,-1,Agent exceeded session timeout (7.5 min),0
+C_skills_t0,0,rich_3468,Textualize/rich,False,0,450.8,450.8,0,0,-1,Agent exceeded session timeout (7.5 min),0
+C_skills_t0,0,rich_3472,Textualize/rich,False,0,450.9,450.9,0,0,-1,Agent exceeded session timeout (7.5 min),0
+C_skills_t0,0,rich_3480,Textualize/rich,False,0,450.8,450.8,0,0,-1,Agent exceeded session timeout (7.5 min),0
+C_skills_t0,0,rich_3675,Textualize/rich,False,0,450.8,450.8,0,0,-1,Agent exceeded session timeout (7.5 min),0
+C_skills_t0,0,rich_3777,Textualize/rich,False,0,450.8,450.8,0,0,-1,Agent exceeded session timeout (7.5 min),0
+C_skills_t0,0,rich_3944,Textualize/rich,False,0,450.9,450.9,0,0,-1,Agent exceeded session timeout (7.5 min),0
+C_skills_t0,0,rich_4075,Textualize/rich,False,0,450.8,450.8,0,0,-1,Agent exceeded session timeout (7.5 min),0
+C_skills_t0,0,rich_4079,Textualize/rich,False,0,452.4,452.4,0,0,-1,Agent exceeded session timeout (7.5 min),0

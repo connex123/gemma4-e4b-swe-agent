@@ -1,0 +1,6 @@
+agent_class: SequentialAgent
+name: swe_pipeline
+description: Attempt 1 (coder, no submit tool) then a gated reviewer that submits clean patches immediately and only re-solves empty, syntax-broken or test-tampering results.
+sub_agents:
+  - config_path: sub_agents/coder.yaml
+  - config_path: sub_agents/rescue.yaml

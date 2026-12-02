@@ -1,0 +1,74 @@
+{
+ "summary": {
+  "R_3stage_t0:coder": {
+   "n": 48,
+   "parsed": 48,
+   "text_call": 0,
+   "text": 0,
+   "other": 0,
+   "first_tools": {
+    "parsed:run_command": 48
+   }
+  },
+  "R_3stage_t0:localizer": {
+   "n": 48,
+   "parsed": 46,
+   "text_call": 0,
+   "text": 1,
+   "other": 1,
+   "first_tools": {
+    "parsed:run_skill_script": 46
+   }
+  },
+  "R_loc_rescue_t0:coder": {
+   "n": 48,
+   "parsed": 47,
+   "text_call": 0,
+   "text": 1,
+   "other": 0,
+   "first_tools": {
+    "parsed:run_command": 43,
+    "parsed:run_skill_script": 4
+   }
+  },
+  "reviewer:v0_run2": {
+   "n": 84,
+   "parsed": 15,
+   "text_call": 69,
+   "text": 0,
+   "other": 0,
+   "first_tools": {
+    "parsed:run_skill_script": 11,
+    "parsed:run_command": 4
+   }
+  },
+  "reviewer:v1_new": {
+   "n": 84,
+   "parsed": 84,
+   "text_call": 0,
+   "text": 0,
+   "other": 0,
+   "first_tools": {
+    "parsed:run_skill_script": 80,
+    "parsed:run_command": 4
+   }
+  },
+  "reviewer:v2_new_nudge": {
+   "n": 84,
+   "parsed": 84,
+   "text_call": 0,
+   "text": 0,
+   "other": 0,
+   "first_tools": {
+    "parsed:run_skill_script": 79,
+    "parsed:run_command": 5
+   }
+  }
+ },
+ "rate": {
+  "v0_run2": 0.17857142857142858,
+  "v1_new": 1.0,
+  "v2_new_nudge": 1.0
+ },
+ "pick": "v1_new"
+}

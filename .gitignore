@@ -1,0 +1,14 @@
+# local-only inputs (competition data / organizer harness — not redistributed)
+recon/
+data/
+runs/
+build/
+# generated kernels
+kernels/*_build/*
+!kernels/run5_build/kernel-metadata.json
+kernels/smoke_*/
+kernels/submit/run.py
+kernels/submit/kernel-metadata.json
+__pycache__/
+*.pyc
+.venv/

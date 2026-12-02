@@ -1,0 +1,1 @@
+{"capture": true, "jobs": [{"arms": ["A_t0"], "split": "train", "reps": 4, "deadline_min": 300}]}

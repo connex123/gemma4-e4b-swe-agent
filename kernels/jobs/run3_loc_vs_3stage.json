@@ -1,0 +1,1 @@
+{"capture": false, "probe": true, "jobs": [{"arms": ["R_loc_rescue_t0", "R_3stage_t0"], "split": "dev_eval", "reps": 2, "rep_offset": 0, "deadline_min": 105}]}

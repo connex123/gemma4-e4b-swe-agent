@@ -1,0 +1,6 @@
+agent_class: SequentialAgent
+name: swe_pipeline
+description: Coder with one-call issue localization (locate.py) and no submit tool, then a gated reviewer that submits clean patches immediately and repairs only broken ones.
+sub_agents:
+  - config_path: sub_agents/coder.yaml
+  - config_path: sub_agents/rescue.yaml
