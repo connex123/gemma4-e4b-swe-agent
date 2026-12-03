@@ -63,7 +63,7 @@ The rule was set beforehand: ship the gate variant only if its mean was ≥ 22.0
 **Outcome:** the gate was called correctly (no text calls), but +0.5 is far below the bar, so **`Base_min_greedy` was locked.**
 
 ## Smoke test and submission
-The exact zip (SHA-256 `f89d1397…c500`) ran on 5 tasks on an L4 and passed (2/5 solved, no errors). It was uploaded on 2026-12-02 at 19:32 UTC.
+The exact zip (SHA-256 `f89d1397…c500`) ran on 5 tasks on an L4 and passed (2/5 solved, no errors). It was uploaded on 2026-12-02 at 19:32 UTC and scored **0.05 public / 0.05 private**, against 15.4% locally.
 
 ## What I'd try next
 - **Edit reliability.** A `replace_lines` tool or an automatic `py_compile` after each edit would target the largest failure modes directly.

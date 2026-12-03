@@ -8,7 +8,7 @@ Everything was built and evaluated in about 25 hours on **free Kaggle L4 GPUs**,
 |---|---|
 | **Shipped agent** | `Base_min_greedy`: one agent, a short instruction prompt plus 3 hygiene rules, greedy decoding, at most 28 tool calls / 7.5 min per task |
 | **Local score** | **19.5 / 127 tasks (15.4%)**, mean of 2 repeats (19, 20) on the full local task set |
-| **Leaderboard** | _pending_ |
+| **Leaderboard** | **0.05** public / **0.05** private (hidden tasks): about the median of E4B entries on the Small Model leaderboard (snapshot of Dec 1), well behind the 31B-model entries on the main board (top: 0.25) |
 | **Bundle** | [`submission/`](submission/): 4 files, 2.7 KB, SHA-256 `f89d1397…c500` |
 
 ## What I learned
@@ -16,7 +16,8 @@ Everything was built and evaluated in about 25 hours on **free Kaggle L4 GPUs**,
 1. **The simplest agent won.** I tried a separate reviewer agent ("rescue"), a reviewer script the agent runs before submitting ("gate"), a localize → code → review pipeline, and custom search skills. None beat a single agent with a short prompt by more than run-to-run noise, and most were slower.
 2. **A 4B model's failures are mechanical, not reasoning failures.** About 12% of runs left broken code (bad indentation, over-escaped strings), about 22% edited the wrong file, and about 10% submitted an empty patch after every edit failed. Extra review steps did not fix this: the gate flagged problems in 61 runs and only 7 of those ended up solved.
 3. **Noise is large, so decision rules came first.** Two repeats of the same agent varied by ±2–3 solves on 48 tasks. Before each comparison I wrote down the threshold a challenger had to clear, tested finalists on 79 *unseen* tasks, and kept a locked held-out split ([`splits.json`](splits.json)) that was never used for tuning.
-4. **Temperature barely mattered.** Greedy decoding and temperature 0.2 scored the same. vLLM with greedy decoding is still not deterministic across repeats.
+4. **My local sandbox was too optimistic.** The agent solved 15.4% of tasks locally but only 5% of the hidden leaderboard tasks. Local tasks and their environments are not a stand-in for the hidden set: next time I'd hold out a check that matches it more closely, or treat local scores as relative only.
+5. **Temperature barely mattered.** Greedy decoding and temperature 0.2 scored the same. vLLM with greedy decoding is still not deterministic across repeats.
 
 The full story, run by run, is in [`docs/experiment-log.md`](docs/experiment-log.md).
 
